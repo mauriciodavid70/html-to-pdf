@@ -1,0 +1,16 @@
+name: html-to-pdf
+services:
+  - name: html-to-pdf-api
+    image:
+      registry_type: DOCR
+      repository: <your-registry>/html-to-pdf-api
+      tag: latest
+    envs:
+      - key: NODE_ENV
+        value: production
+    http_port: 3000
+    instance_count: 1
+    instance_size_slug: basic-xxs
+    health_check:
+      path: /
+      initial_delay_seconds: 10

@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Output
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local deployment config (see app-spec-example.yaml)
+app-spec.yaml

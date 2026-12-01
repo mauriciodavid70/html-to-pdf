@@ -1,0 +1,8 @@
+services:
+  html-to-pdf-api:
+    build: .
+    ports:
+    - "8080:3000"
+    environment:
+    - NODE_ENV=production
+    restart: always
